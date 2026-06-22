@@ -195,6 +195,4 @@ eventSchema.pre("save", function () {
   }
 })
 
-eventSchema.index({ slug: 1 }, { unique: true })
-
 export const Event = models.Event || model<IEvent>("Event", eventSchema)
