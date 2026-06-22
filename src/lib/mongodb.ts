@@ -31,6 +31,7 @@ export async function connectToDatabase(): Promise<Mongoose> {
   if (!cached.promise) {
     const options: ConnectOptions = {
       bufferCommands: false,
+      dbName: "devent-dev"
     }
 
     // Create the connection promise once and share it between concurrent calls.
